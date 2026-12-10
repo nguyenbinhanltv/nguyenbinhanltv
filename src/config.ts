@@ -42,6 +42,10 @@ export const siteConfig: SiteConfig = {
 export const navBarConfig: NavBarConfig = {
 	links: [
 		LinkPreset.Home,
+		{
+			name: "Portfolio",
+			url: "/portfolio/",
+		},
 		LinkPreset.Archive,
 		LinkPreset.About,
 		{
@@ -55,14 +59,20 @@ export const navBarConfig: NavBarConfig = {
 export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/avatar-xianxia.jpg", // Relative to the /src directory. Swap to 'assets/images/avatar-obsidian.jpg' for Option 2
 	name: "Alan Nguyen",
-	realm: "Hóa Thần · Tech Lead",
-	bio: "Senior Software Engineer (6+ yrs) — Architecting, securing & scaling distributed platforms.",
+	realm: "Hóa Thần · Tech Manager & CTO",
+	badges: ["FE Japan", "Multi-Cloud K8s", "Web3 · AI"],
+	bio: "Technical Manager, Tech Lead & Co-Founder/CTO (6+ YOE) — 100K+ users · 1,500+ enterprise stores.",
 	location: "Ho Chi Minh City, Vietnam",
 	links: [
 		{
 			name: "GitHub",
 			icon: "fa6-brands:github",
 			url: "https://github.com/nguyenbinhanltv",
+		},
+		{
+			name: "LinkedIn",
+			icon: "fa6-brands:linkedin-in",
+			url: "https://linkedin.com/in/an-nguyen-techm",
 		},
 		{
 			name: "Resume",
@@ -73,11 +83,6 @@ export const profileConfig: ProfileConfig = {
 			name: "Email",
 			icon: "fa6-solid:envelope",
 			url: "mailto:nguyenbinhanltv@gmail.com",
-		},
-		{
-			name: "Facebook",
-			icon: "fa6-brands:facebook",
-			url: "https://facebook.com/ngbinhan",
 		},
 	],
 };

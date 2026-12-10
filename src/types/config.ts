@@ -70,6 +70,7 @@ export type ProfileConfig = {
 	avatar?: string;
 	name: string;
 	realm?: string;
+	badges?: string[];
 	bio?: string;
 	phone?: string;
 	location?: string;

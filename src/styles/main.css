@@ -25,6 +25,28 @@
         background-color: var(--seal-accent);
         box-shadow: 0 0 6px rgba(194, 65, 75, 0.65);
     }
+    .xianxia-glass {
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+    }
+    .xianxia-seal-stamp {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 2.1rem;
+        height: 2.1rem;
+        padding: 0 0.35rem;
+        border-radius: 0.45rem;
+        font-family: "JetBrains Mono Variable", ui-monospace, monospace;
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        color: #fff5f5;
+        background: linear-gradient(145deg, #c2414b 0%, #991b26 100%);
+        border: 1px solid rgba(255, 228, 230, 0.35);
+        box-shadow: 0 4px 12px -2px rgba(194, 65, 75, 0.45);
+        user-select: none;
+    }
     h1, h2, h3, h4, h5, h6, p, a, span, li, ul, ol, blockquote, code, pre, table, th, td, strong {
         @apply transition;
     }

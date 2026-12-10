@@ -4,6 +4,7 @@ import Footer from "@components/Footer.astro";
 import Navbar from "@components/Navbar.astro";
 import WriterLoading from "@components/WriterLoading.astro";
 import SideBar from "@components/widget/SideBar.astro";
+import MoonlitAtmosphere from "@components/xianxia/MoonlitAtmosphere.svelte";
 import type { MarkdownHeading } from "astro";
 import { Icon } from "astro-icon/components";
 import ImageWrapper from "../components/misc/ImageWrapper.astro";
@@ -65,8 +66,9 @@ const mainPanelTop = siteConfig.banner.enable
                   src={siteConfig.banner.src} position={siteConfig.banner.position}
     >
     </ImageWrapper>
+    <MoonlitAtmosphere client:idle />
     <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/35 via-transparent to-[var(--page-bg)]"></div>
-    <div class="pointer-events-none hidden lg:flex flex-col justify-end absolute inset-x-0 bottom-[7rem] max-w-[var(--page-width)] mx-auto px-8">
+    <div class="pointer-events-none hidden lg:flex flex-col justify-end absolute inset-x-0 bottom-[7rem] max-w-[var(--page-width)] mx-auto px-8 z-20">
         <div class="max-w-md select-none">
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-black/40 backdrop-blur-sm border border-white/15 text-xs font-mono tracking-widest uppercase text-slate-200/90 mb-2">
                 <span class="xianxia-seal-dot"></span>

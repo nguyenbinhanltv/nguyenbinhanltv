@@ -1,25 +1,14 @@
 ---
-
-import { getEntry, render } from "astro:content";
-import Markdown from "@components/misc/Markdown.astro";
+import CareerTimeline from "@components/xianxia/CareerTimeline.svelte";
 import I18nKey from "../i18n/i18nKey";
 import { i18n } from "../i18n/translation";
 import MainGridLayout from "../layouts/MainGridLayout.astro";
-
-const aboutPost = await getEntry("spec", "about");
-
-if (!aboutPost) {
-	throw new Error("About page content not found");
-}
-
-const { Content } = await render(aboutPost);
 ---
-<MainGridLayout title={i18n(I18nKey.about)} description={i18n(I18nKey.about)}>
-    <div class="flex w-full rounded-[var(--radius-large)] overflow-hidden relative min-h-32">
-        <div class="card-base z-10 px-9 py-6 relative w-full ">
-            <Markdown class="mt-2">
-                <Content />
-            </Markdown>
-        </div>
+<MainGridLayout
+	title={i18n(I18nKey.about)}
+	description="Đạo Lộ Tu Vi & Curriculum Vitae of Nguyen Binh An (Alan Nguyen) — Technical Manager, Tech Lead & Co-Founder/CTO."
+>
+    <div data-pagefind-body>
+        <CareerTimeline client:load />
     </div>
 </MainGridLayout>
