@@ -8,7 +8,11 @@ import { getSortedPostsList } from "../utils/content-utils";
 const sortedPostsList = await getSortedPostsList();
 ---
 
-<MainGridLayout title={i18n(I18nKey.archive)}>
-    <ArchivePanel sortedPosts={sortedPostsList} client:only="svelte"></ArchivePanel>
+<MainGridLayout
+	title={`${i18n(I18nKey.archive)} · Tàng Kinh Các`}
+	description="Curated archive of technical articles, DevOps runbooks, frontend architecture notes, and product guides by Nguyen Binh An (Alan Nguyen)."
+>
+	<div data-pagefind-body>
+		<ArchivePanel sortedPosts={sortedPostsList} client:load />
+	</div>
 </MainGridLayout>
-

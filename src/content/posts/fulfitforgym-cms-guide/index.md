@@ -1,30 +1,17 @@
 ---
-title: Fulfit For Gym CMS gym owner guide
+title: "Fulfit For Gym CMS — Gym Owner Operations Guide"
 published: 2024-11-29
-description: "How to use Fulfit For Gym CMS."
+updated: 2026-12-10
+description: "Complete operational manual for gym owners using the Fulfit For Gym CMS—covering tablet device setup, Polar heart-rate sensor pairing, and workout session management."
 image: "./fulfitforgym/fulfitforgym.png"
-tags: ["Airstage"]
-category: Guides
+tags: ["FitSync", "CMS", "HealthTech", "Guide"]
+category: "Product Guides"
 draft: false
 ---
 
-# Table of contents
-
-- [Table of contents](#table-of-contents)
-  - [CMS introduction](#cms-introduction)
-  - [CMS interface](#cms-interface)
-  - [CMS login](#cms-login)
-  - [CMS (devices) tablet](#cms-devices-tablet)
-    - [Overview of page tablet (devices) list features](#overview-of-page-tablet-devices-list-features)
-    - [Main features of a tablet (device)](#main-features-of-a-tablet-device)
-  - [CMS Polar sensors](#cms-polar-sensors)
-  - [CMS session](#cms-session)
-  - [Using Fulfit For Gym service for the first time](#using-fulfit-for-gym-service-for-the-first-time)
-    - [Step 1: Prepare the environment and necessary equipment](#step-1-prepare-the-environment-and-necessary-equipment)
-    - [Step 2: Login gym owner account to tablet](#step-2-login-gym-owner-account-to-tablet)
-    - [Step 3: Turn on Polar sensor, check Polar UUID](#step-3-turn-on-polar-sensor-check-polar-uuid)
-    - [Step 4: Create Polar sensor for a tablet on CMS](#step-4-create-polar-sensor-for-a-tablet-on-cms)
-    - [Step 5: Test connection between Polar sensor and Fulfit For Gym app](#step-5-test-connection-between-polar-sensor-and-fulfit-for-gym-app)
+:::note[Operations Manual]
+Use the right-hand **Table of Contents** to jump directly to tablet device provisioning, Polar heart-rate sensor pairing, or first-time gym setup steps.
+:::
 
 ## CMS introduction
 

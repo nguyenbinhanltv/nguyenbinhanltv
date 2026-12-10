@@ -10,6 +10,47 @@ import {
 const _props: Record<string, unknown> = $props();
 
 let activePillar: string = $state("all");
+let emailCopied: boolean = $state(false);
+
+const ENGINEERING_PRINCIPLES = [
+	{
+		kanji: "穩",
+		title: "Resilience & GitOps First",
+		subtitle: "Hộ Sơn Trận Pháp",
+		description:
+			"Declarative Kubernetes + ArgoCD deployments, observable telemetry (Grafana / CloudWatch), and graceful failure modes before chasing novelty.",
+	},
+	{
+		kanji: "精",
+		title: "Japanese Enterprise QA Rigor",
+		subtitle: "Tinh Luyện Đạo Tâm",
+		description:
+			"Zero-guesswork specs, clean domain boundaries, strict auditability, and calm execution for mission-critical systems serving 1,500+ stores.",
+	},
+	{
+		kanji: "通",
+		title: "Pragmatic Full-Stack Ownership",
+		subtitle: "Vạn Pháp Quy Tông",
+		description:
+			"From mobile biometrics & Web3 contracts to CQRS queues and bare-metal K8s—choosing the simplest architecture that scales cleanly with the business.",
+	},
+];
+
+async function copyEmail() {
+	try {
+		await navigator.clipboard.writeText(CULTIVATOR_IDENTITY.email);
+		emailCopied = true;
+		setTimeout(() => {
+			emailCopied = false;
+		}, 2000);
+	} catch {
+		window.location.href = `mailto:${CULTIVATOR_IDENTITY.email}`;
+	}
+}
+
+function printProfile() {
+	window.print();
+}
 
 const visiblePillars = $derived(
 	activePillar === "all"
@@ -69,15 +110,42 @@ const visiblePillars = $derived(
 					<Icon icon="fa6-solid:scroll" class="text-sm" />
 					<span>JSON Resume</span>
 				</a>
-				<a
-					href={`mailto:${CULTIVATOR_IDENTITY.email}`}
-					class="btn-regular inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold active:scale-95 cursor-pointer"
+				<button
+					type="button"
+					onclick={copyEmail}
+					class="btn-regular cursor-pointer inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold active:scale-95"
 				>
-					<Icon icon="fa6-solid:envelope" class="text-sm" />
-					<span>{CULTIVATOR_IDENTITY.email}</span>
-				</a>
+					<Icon icon={emailCopied ? "material-symbols:check-rounded" : "fa6-solid:envelope"} class="text-sm" />
+					<span>{emailCopied ? "Email Copied!" : CULTIVATOR_IDENTITY.email}</span>
+				</button>
+				<button
+					type="button"
+					onclick={printProfile}
+					class="btn-regular cursor-pointer inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold active:scale-95"
+				>
+					<Icon icon="material-symbols:print-outline-rounded" class="text-base" />
+					<span>Print / PDF</span>
+				</button>
 			</div>
 		</div>
+	</section>
+
+	<!-- Engineering Principles ("Đạo Pháp Kiến Trúc") -->
+	<section class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+		{#each ENGINEERING_PRINCIPLES as principle}
+			<div class="card-base xianxia-card p-5">
+				<div class="flex items-center gap-2.5 mb-2.5">
+					<span class="xianxia-seal-stamp" aria-hidden="true">{principle.kanji}</span>
+					<div>
+						<h2 class="text-sm font-bold text-90">{principle.title}</h2>
+						<div class="text-[0.7rem] font-mono text-[var(--primary)]">{principle.subtitle}</div>
+					</div>
+				</div>
+				<p class="text-xs md:text-[0.82rem] text-75 leading-relaxed">
+					{principle.description}
+				</p>
+			</div>
+		{/each}
 	</section>
 
 	<!-- 5-Stage Cultivation Career Timeline -->
@@ -239,6 +307,41 @@ const visiblePillars = $derived(
 					</div>
 				</div>
 			{/each}
+		</div>
+	</section>
+
+	<!-- Contact & Technical Advisory CTA -->
+	<section class="card-base xianxia-glass p-6 md:p-7 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+		<div>
+			<div class="flex items-center gap-2 mb-1">
+				<span class="xianxia-seal-dot" aria-hidden="true"></span>
+				<span class="text-xs font-mono uppercase tracking-wider text-[var(--primary)]">Truyền Âm · Let's Connect</span>
+			</div>
+			<h2 class="text-lg font-bold text-90">
+				Open for Technical Architecture, Advisory &amp; Leadership Conversations
+			</h2>
+			<p class="text-sm text-75 mt-0.5">
+				Building distributed platforms, multi-cloud Kubernetes ops, Web3 ecosystems, or scaling Japan/Global teams? Let's talk.
+			</p>
+		</div>
+		<div class="flex flex-wrap items-center gap-2 shrink-0">
+			<button
+				type="button"
+				onclick={copyEmail}
+				class="cursor-pointer inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-[var(--primary)] text-white dark:text-slate-950 hover:opacity-90 active:scale-95 transition"
+			>
+				<Icon icon={emailCopied ? "material-symbols:check-rounded" : "material-symbols:content-copy-outline-rounded"} class="text-base" />
+				<span>{emailCopied ? "Copied Email ✓" : "Copy Email"}</span>
+			</button>
+			<a
+				href={CULTIVATOR_IDENTITY.linkedin}
+				target="_blank"
+				rel="noopener noreferrer"
+				class="btn-regular inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold active:scale-95 cursor-pointer"
+			>
+				<Icon icon="fa6-brands:linkedin-in" class="text-sm" />
+				<span>Message on LinkedIn</span>
+			</a>
 		</div>
 	</section>
 </div>

@@ -202,3 +202,14 @@
     scroll-behavior: auto !important;
   }
 }
+
+@media print {
+  #top-row, #banner-wrapper, #sidebar, #toc-wrapper, .footer, #back-to-top-btn {
+    display: none !important;
+  }
+  body, .card-base {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    box-shadow: none !important;
+  }
+}

@@ -1,89 +1,98 @@
 ---
-title: 10 Websites every Web developer should at least look
+title: "10 Essential Developer Websites & UI Tools Every Web Engineer Should Bookmark"
 published: 2024-10-27
-description: If you are a web developer, you might be obsessed with finding a website that can save you tons of time.
-image: './cover.png'
-tags: [Frontend, Webdev, Javascript, Benginners]
-category: Frontend
+updated: 2026-12-10
+description: "A curated shortlist of 10 high-leverage web tools for frontend engineers—covering UI component inspiration, API docs, network diagnostics, and free dev tiers."
+image: "./cover.png"
+tags: ["Frontend", "WebDev", "UI/UX", "Productivity"]
+category: "Frontend & UI"
 draft: false
 ---
 
-# UI verse
+Great frontend and full-stack engineers rarely reinvent every micro-interaction or utility from scratch. Having a tight set of high-signal reference sites saves hours across prototyping, debugging, documentation lookup, and visual polish.
 
-UI verse is massive library with 100s of design elements that you can just copy paste into your website. It is one of the largest Open source UI library.
+Here are **10 practical websites** worth keeping in your engineering bookmarks.
 
-Link <https://uiverse.io/checkboxes>
+## 1. Uiverse
 
-![UIverse](./website-1.png)
+A massive open-source library of community-crafted CSS and Tailwind micro-components—buttons, loaders, toggles, cards, and inputs—ready to inspect, adapt, and drop into prototypes.
 
-# Glitch
+- **Link**: [uiverse.io](https://uiverse.io/)
 
-Glitch helps to create your next web project in browser with no setup and instant deployment.
+![Uiverse UI components](./website-1.png)
 
-Link: <https://glitch.com>
+## 2. Glitch
 
-![Glitch](./website-2.png)
+Instant browser-based sandbox for spinning up full-stack Node.js and web prototypes with live URLs and zero local setup—great for sharing quick reproductions or workshops.
 
-# Shots.so
+- **Link**: [glitch.com](https://glitch.com/)
 
-Create beautifully designed image backgrounds for your images. With over 100’s of prebuilt as well as customizable templates, you can make your images 10X better
+![Glitch browser sandbox](./website-2.png)
 
-Link: <https://www.shots.so>
+## 3. Shots.so
 
-![Shots.so](./website-3.png)
+Create clean, presentation-grade device mockups and gradient backdrops for release notes, README previews, and technical blog posts in seconds.
 
-# Dev Docs
+- **Link**: [shots.so](https://www.shots.so/)
 
-What if you have a documentation which have documented almost everything you need? DevDocs combines multiple API documentations in a fast, organized, and searchable interface.
+![Shots.so mockup generator](./website-3.png)
 
-Link: <https://devdocs.io/>
+## 4. DevDocs
 
-![Dev Docs](./website-4.png)
+Aggregates documentation for dozens of languages, frameworks, and web APIs (TypeScript, React, Node.js, PostgreSQL, Nginx, Rust, Go) into a single lightning-fast, keyboard-searchable interface with offline support.
 
-# LambdaTest Free Online Tools
+- **Link**: [devdocs.io](https://devdocs.io/)
 
-A collection of free online tools, utilities, and libraries that will help developers, testers, designers, in their day to day tasks
+![DevDocs unified API documentation](./website-4.png)
 
-Link: <https://www.lambdatest.com/free-online-tools>
+## 5. LambdaTest Free Online Tools
 
-![Dev Docs](./website-5.png)
+A convenient bundle of quick developer utilities—JSON/YAML formatters, regex testers, encoders, and responsive validators—when you need a fast browser check without installing extra CLI tools.
 
-# Mobbin
+- **Link**: [lambdatest.com/free-online-tools](https://www.lambdatest.com/free-online-tools)
 
-The world’s largest mobile and web design library. Save hours of UI & UX research with our library of 300,000+ screens from the world’s best designed apps.
+![LambdaTest online utilities](./website-5.png)
 
-Link: <http://Mobbin.com>
+## 6. Mobbin
 
-![Mobbin](./website-6.png)
+One of the richest real-world UI/UX reference libraries on the web, indexing hundreds of thousands of production screens and user flows from top mobile and web products. Indispensable when designing onboarding, checkout, or dashboard flows.
 
-# Ping Test
+- **Link**: [mobbin.com](https://mobbin.com/)
 
-You can ping any IP address or hostname from 10 locations in parallel.
+![Mobbin UI/UX pattern library](./website-6.png)
 
-Link: <https://tools.keycdn.com/ping>
+## 7. KeyCDN Ping Test
 
-![Ping Test](./website-7.png)
+Measure ICMP latency to any domain or IP simultaneously from 10+ global PoPs—handy for verifying DNS propagation, CloudFront/CDN routing, and regional latency during launches.
 
-# LandingFolio
+- **Link**: [tools.keycdn.com/ping](https://tools.keycdn.com/ping)
 
-Most developers are not designers and this website is the best choice for developers to get inspiration
+![KeyCDN global ping test](./website-7.png)
 
-Link: <https://www.landingfolio.com/>
+## 8. LandingFolio
 
-![LandingFolio](./website-8.png)
+Curated gallery of high-converting landing pages, pricing tables, and hero layouts filtered by industry and design pattern—an easy shortcut when engineers need strong layout inspiration.
 
-# Free for Dev
+- **Link**: [landingfolio.com](https://www.landingfolio.com/)
 
-A compilation of free software and services, covering everything from SaaS to developer tools, APIs, and cloud platforms.
+![LandingFolio design inspiration](./website-8.png)
 
-Link: <https://free-for.dev/#/>
+## 9. Free for Dev
 
-![Free for Dev](./website-9.png)
+A community-maintained directory of generous free tiers across cloud infrastructure, observability, CI/CD, DNS, databases, and developer APIs—gold for side projects, MVPs, and proof-of-concepts.
 
-# Tiny Wow
+- **Link**: [free-for.dev](https://free-for.dev/)
 
-We always look for a free alternative and this website is a goldmine. Discover a wide range of free tools and services.
+![Free for Dev directory](./website-9.png)
 
-Link: <https://tinywow.com/>
+## 10. TinyWow
 
-![Tiny Wow](./website-10.png)
+An all-in-one browser utility belt for quick PDF manipulation, image conversion/compression, and file utilities without paywalls or desktop installs.
+
+- **Link**: [tinywow.com](https://tinywow.com/)
+
+![TinyWow file utilities](./website-10.png)
+
+:::tip[Takeaway]
+Bookmark tools by workflow stage—**Mobbin / LandingFolio** during discovery, **DevDocs / Uiverse** during implementation, **KeyCDN Ping** during deployment, and **Shots.so** when documenting your ship.
+:::

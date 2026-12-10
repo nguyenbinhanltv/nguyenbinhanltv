@@ -1,11 +1,13 @@
 ---
 import type { GetStaticPaths } from "astro";
+import { Icon } from "astro-icon/components";
 import Pagination from "../components/control/Pagination.astro";
 import PostPage from "../components/PostPage.astro";
 import HeroImpactStrip from "../components/xianxia/HeroImpactStrip.astro";
 import { PAGE_SIZE } from "../constants/constants";
 import MainGridLayout from "../layouts/MainGridLayout.astro";
 import { getSortedPosts } from "../utils/content-utils";
+import { url } from "../utils/url-utils";
 
 export const getStaticPaths = (async ({ paginate }) => {
 	const allBlogPosts = await getSortedPosts();
@@ -29,6 +31,13 @@ const isFirstPage = page.currentPage === 1;
                     Tàng Kinh Các · Latest Technical Scrolls
                 </h2>
             </div>
+            <a
+                href={url("/archive/")}
+                class="inline-flex items-center gap-1 text-xs font-mono font-medium text-[var(--primary)] hover:underline cursor-pointer"
+            >
+                <span>Explore Archive</span>
+                <Icon name="material-symbols:arrow-forward-rounded" class="text-sm" />
+            </a>
         </div>
     )}
     <PostPage page={page}></PostPage>
