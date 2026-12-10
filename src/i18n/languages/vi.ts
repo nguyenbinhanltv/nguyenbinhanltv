@@ -2,10 +2,10 @@ import Key from "../i18nKey";
 import type { Translation } from "../translation";
 
 export const vi: Translation = {
-	[Key.home]: "Trang chủ",
-	[Key.about]: "Thông tin của tui",
-	[Key.archive]: "Lịch sử lưu trữ",
-	[Key.search]: "Tìm kiếm",
+	[Key.home]: "Động Phủ",
+	[Key.about]: "Đạo Lộ",
+	[Key.archive]: "Tàng Kinh Các",
+	[Key.search]: "Tra cứu bí kíp",
 
 	[Key.tags]: "Thẻ",
 	[Key.categories]: "Thể loại",

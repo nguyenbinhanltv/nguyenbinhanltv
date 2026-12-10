@@ -1,99 +1,146 @@
-# 🍥Alan Nguyen  
-![Node.js >= 20](https://img.shields.io/badge/node.js-%3E%3D20-brightgreen) 
-![pnpm >= 9](https://img.shields.io/badge/pnpm-%3E%3D9-blue) 
-[![DeepWiki](https://img.shields.io/badge/DeepWiki-saicaca%2Ffuwari-blue.svg?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAyCAYAAAAnWDnqAAAAAXNSR0IArs4c6QAAA05JREFUaEPtmUtyEzEQhtWTQyQLHNak2AB7ZnyXZMEjXMGeK/AIi+QuHrMnbChYY7MIh8g01fJoopFb0uhhEqqcbWTp06/uv1saEDv4O3n3dV60RfP947Mm9/SQc0ICFQgzfc4CYZoTPAswgSJCCUJUnAAoRHOAUOcATwbmVLWdGoH//PB8mnKqScAhsD0kYP3j/Yt5LPQe2KvcXmGvRHcDnpxfL2zOYJ1mFwrryWTz0advv1Ut4CJgf5uhDuDj5eUcAUoahrdY/56ebRWeraTjMt/00Sh3UDtjgHtQNHwcRGOC98BJEAEymycmYcWwOprTgcB6VZ5JK5TAJ+fXGLBm3FDAmn6oPPjR4rKCAoJCal2eAiQp2x0vxTPB3ALO2CRkwmDy5WohzBDwSEFKRwPbknEggCPB/imwrycgxX2NzoMCHhPkDwqYMr9tRcP5qNrMZHkVnOjRMWwLCcr8ohBVb1OMjxLwGCvjTikrsBOiA6fNyCrm8V1rP93iVPpwaE+gO0SsWmPiXB+jikdf6SizrT5qKasx5j8ABbHpFTx+vFXp9EnYQmLx02h1QTTrl6eDqxLnGjporxl3NL3agEvXdT0WmEost648sQOYAeJS9Q7bfUVoMGnjo4AZdUMQku50McDcMWcBPvr0SzbTAFDfvJqwLzgxwATnCgnp4wDl6Aa+Ax283gghmj+vj7feE2KBBRMW3FzOpLOADl0Isb5587h/U4gGvkt5v60Z1VLG8BhYjbzRwyQZemwAd6cCR5/XFWLYZRIMpX39AR0tjaGGiGzLVyhse5C9RKC6ai42ppWPKiBagOvaYk8lO7DajerabOZP46Lby5wKjw1HCRx7p9sVMOWGzb/vA1hwiWc6jm3MvQDTogQkiqIhJV0nBQBTU+3okKCFDy9WwferkHjtxib7t3xIUQtHxnIwtx4mpg26/HfwVNVDb4oI9RHmx5WGelRVlrtiw43zboCLaxv46AZeB3IlTkwouebTr1y2NjSpHz68WNFjHvupy3q8TFn3Hos2IAk4Ju5dCo8B3wP7VPr/FGaKiG+T+v+TQqIrOqMTL1VdWV1DdmcbO8KXBz6esmYWYKPwDL5b5FA1a0hwapHiom0r/cKaoqr+27/XcrS5UwSMbQAAAABJRU5ErkJggg==)](https://deepwiki.com/saicaca/fuwari)
-[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fsaicaca%2Ffuwari.svg?type=shield&issueType=license)](https://app.fossa.com/projects/git%2Bgithub.com%2Fsaicaca%2Ffuwari?ref=badge_shield&issueType=license)
+<div align="center">
 
-A static blog built with [Astro](https://astro.build) based on [Fuwari](https://github.com/saicaca/fuwari).
+<img src="./public/assets/banner-xianxia.jpg" alt="Huyền Nguyệt Bạch Thụ — Alan Nguyen IT Tu Tiên Banner" width="100%" />
 
-[**🖥️ Live Demo**](https://nguyenbinhanltv.github.io)
+<br />
 
-![Preview Image](https://raw.githubusercontent.com/saicaca/resource/main/fuwari/home.png)
+# 🌙 Alan Nguyen · `@nguyenbinhanltv`
 
-🌏 README in
-[**中文**](https://github.com/saicaca/fuwari/blob/main/docs/README.zh-CN.md) /
-[**日本語**](https://github.com/saicaca/fuwari/blob/main/docs/README.ja.md) /
-[**한국어**](https://github.com/saicaca/fuwari/blob/main/docs/README.ko.md) /
-[**Español**](https://github.com/saicaca/fuwari/blob/main/docs/README.es.md) /
-[**ไทย**](https://github.com/saicaca/fuwari/blob/main/docs/README.th.md) /
-[**Tiếng Việt**](https://github.com/saicaca/fuwari/blob/main/docs/README.vi.md) /
-[**Bahasa Indonesia**](https://github.com/saicaca/fuwari/blob/main/docs/README.id.md) (Provided by the community and may not always be up-to-date)
+### **Senior Software Engineer & Tech Lead · 6+ Years**
+*Kiến Trúc Sư Hệ Thống Phân Tán & Đa Nền Tảng · Distributed Systems & Multi-Platform Cultivator*
 
-## ✨ Features
+<br />
 
-- [x] Built with [Astro](https://astro.build) and [Tailwind CSS](https://tailwindcss.com)
-- [x] Smooth animations and page transitions
-- [x] Light / dark mode
-- [x] Customizable theme colors & banner
-- [x] Responsive design
-- [x] Search functionality with [Pagefind](https://pagefind.app/)
-- [x] [Markdown extended features](https://github.com/saicaca/fuwari?tab=readme-ov-file#-markdown-extended-syntax)
-- [x] Table of contents
-- [x] RSS feed
+> *「 Nhất niệm thành trận, vạn dòng hóa linh — Architecting, securing & scaling distributed realms. 」*
 
-## 🚀 Getting Started
+<br />
 
-1. Create your blog repository:
-    - [Generate a new repository](https://github.com/saicaca/fuwari/generate) from this template or fork this repository.
-    - Or run one of the following commands:
-       ```sh
-       npm create fuwari@latest
-       yarn create fuwari
-       pnpm create fuwari@latest
-       bun create fuwari@latest
-       deno run -A npm:create-fuwari@latest
-       ```
-2. To edit your blog locally, clone your repository, run `pnpm install` to install dependencies.
-    - Install [pnpm](https://pnpm.io) `npm install -g pnpm` if you haven't.
-3. Edit the config file `src/config.ts` to customize your blog.
-4. Run `pnpm new-post <filename>` to create a new post and edit it in `src/content/posts/`.
-5. Deploy your blog to Vercel, Netlify, GitHub Pages, etc. following [the guides](https://docs.astro.build/en/guides/deploy/). You need to edit the site configuration in `astro.config.mjs` before deployment.
+[![Blog](https://img.shields.io/badge/Động_Phủ_Blog-nguyenbinhanltv.github.io-0d1117?style=for-the-badge&logo=astro&logoColor=93c5fd&labelColor=1e293b)](https://nguyenbinhanltv.github.io/nguyenbinhanltv/)
+[![Resume](https://img.shields.io/badge/Linh_Bài_Resume-JSON_Resume-0d1117?style=for-the-badge&logo=readdotcv&logoColor=e6eef6&labelColor=1e293b)](https://registry.jsonresume.org/nguyenbinhanltv)
+[![Email](https://img.shields.io/badge/Truyền_Âm-nguyenbinhanltv@gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=93c5fd&labelColor=1e293b)](mailto:nguyenbinhanltv@gmail.com)
+[![Facebook](https://img.shields.io/badge/Đạo_Hữu-Facebook-0d1117?style=for-the-badge&logo=facebook&logoColor=93c5fd&labelColor=1e293b)](https://facebook.com/ngbinhan)
 
-## 📝 Frontmatter of Posts
+</div>
+
+---
+
+## 🏮 Tự Bạch · About the Cultivator
 
 ```yaml
----
-title: My First Blog Post
-published: 2023-09-09
-description: This is the first post of my new Astro blog.
-image: ./cover.jpg
-tags: [Foo, Bar]
-category: Front-end
-draft: false
-lang: jp      # Set only if the post's language differs from the site's language in `config.ts`
----
+cultivator:   Alan Nguyen (An Binh Nguyen)
+sect:         "@DSC-HSU · Ho Chi Minh City, Vietnam"
+realm:        "Hóa Thần · Senior Software Engineer & Tech Lead (6+ Years)"
+focus:        ["Distributed Platforms", "Security & Scaling", "Multi-Platform Systems", "AI Integration"]
+philosophy:   "Clean architecture, resilient production systems, and continuous cultivation."
 ```
 
-## 🧩 Markdown Extended Syntax
+---
 
-In addition to Astro's default support for [GitHub Flavored Markdown](https://github.github.com/gfm/), several extra Markdown features are included:
+## ⚡ Cảnh Giới Tu Luyện · Cultivation Journey
 
-- Admonitions ([Preview and Usage](https://fuwari.vercel.app/posts/markdown-extended/#admonitions))
-- GitHub repository cards ([Preview and Usage](https://fuwari.vercel.app/posts/markdown-extended/#github-repository-cards))
-- Enhanced code blocks with Expressive Code ([Preview](https://fuwari.vercel.app/posts/expressive-code/) / [Docs](https://expressive-code.com/))
+| Cảnh Giới · Realm | Giai Đoạn · Era | Tông Môn · Role | Thành Tựu & Chiến Tích · Key Milestones |
+| :--- | :--- | :--- | :--- |
+| **Hóa Thần** · *Tech Lead* | `09/2024 – Present` | **Software Development Team Lead** | Leading core engineering teams in architecting, securing, and scaling distributed & multi-platform production systems. |
+| **Nguyên Anh** · *Fullstack* | `02/2023 – 09/2024` | **AIRSTAGE CO.,LTD** | Built **OCR E-Invoice Management System** (`Angular`, `NestJS`) and **Airvoice** real-time AI multilingual app (`Flutter`, `NestJS`, `OpenAI`). |
+| **Kim Đan** · *Core Dev* | `06/2022 – 02/2023` | **Pinbus** *(IoT Startup)* | Architected IoT battery-rental ecosystem (`Java Spring Boot`, `Vue`, `Angular`, `React`) & payment gateways (`ZaloPay`, `VNPay`, `MoMo`, `Visa/MasterCard`). |
+| **Trúc Cơ** · *Fullstack* | `07/2021 – 05/2022` | **INNOTEK** *(Japan / Vietnam)* | Delivered cross-border products **Torenta**, **Zeitgypsum** (QR logistics) & **Teniko** using `Laravel`, `Flutter`, `Ionic`, and `Angular`. |
 
-## ⚡ Commands
+---
 
-All commands are run from the root of the project, from a terminal:
+## ⚔️ Tứ Đại Công Pháp · Tech Arsenal
 
-| Command                    | Action                                              |
-|:---------------------------|:----------------------------------------------------|
-| `pnpm install`             | Installs dependencies                               |
-| `pnpm dev`                 | Starts local dev server at `localhost:4321`         |
-| `pnpm build`               | Build your production site to `./dist/`             |
-| `pnpm preview`             | Preview your build locally, before deploying        |
-| `pnpm check`               | Run checks for errors in your code                  |
-| `pnpm format`              | Format your code using Biome                        |
-| `pnpm new-post <filename>` | Create a new post                                   |
-| `pnpm astro ...`           | Run CLI commands like `astro add`, `astro check`    |
-| `pnpm astro --help`        | Get help using the Astro CLI                        |
+<table>
+  <tr>
+    <td align="left" width="24%"><strong>🗡️ Ngự Kiếm Chi Thuật</strong><br /><sub>Frontend & Multi-Platform</sub></td>
+    <td>
+      <img src="https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=93c5fd" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=93c5fd" alt="React" />
+      <img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=e6eef6" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Vue.js-111827?style=flat-square&logo=vuedotjs&logoColor=93c5fd" alt="Vue.js" />
+      <img src="https://img.shields.io/badge/Nuxt-111827?style=flat-square&logo=nuxtdotjs&logoColor=93c5fd" alt="Nuxt" />
+      <img src="https://img.shields.io/badge/Angular-111827?style=flat-square&logo=angular&logoColor=e6eef6" alt="Angular" />
+      <img src="https://img.shields.io/badge/Astro-111827?style=flat-square&logo=astro&logoColor=e6eef6" alt="Astro" />
+      <img src="https://img.shields.io/badge/Svelte-111827?style=flat-square&logo=svelte&logoColor=e6eef6" alt="Svelte" />
+      <img src="https://img.shields.io/badge/Flutter-111827?style=flat-square&logo=flutter&logoColor=93c5fd" alt="Flutter" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-111827?style=flat-square&logo=tailwindcss&logoColor=93c5fd" alt="Tailwind CSS" />
+    </td>
+  </tr>
+  <tr>
+    <td align="left"><strong>🌀 Nội Công Tâm Pháp</strong><br /><sub>Backend, Microservices & Data</sub></td>
+    <td>
+      <img src="https://img.shields.io/badge/NestJS-111827?style=flat-square&logo=nestjs&logoColor=e6eef6" alt="NestJS" />
+      <img src="https://img.shields.io/badge/Node.js-111827?style=flat-square&logo=nodedotjs&logoColor=93c5fd" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Spring_Boot-111827?style=flat-square&logo=springboot&logoColor=93c5fd" alt="Spring Boot" />
+      <img src="https://img.shields.io/badge/Laravel-111827?style=flat-square&logo=laravel&logoColor=e6eef6" alt="Laravel" />
+      <img src="https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=93c5fd" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/MySQL-111827?style=flat-square&logo=mysql&logoColor=93c5fd" alt="MySQL" />
+      <img src="https://img.shields.io/badge/Elasticsearch-111827?style=flat-square&logo=elasticsearch&logoColor=e6eef6" alt="ELK" />
+    </td>
+  </tr>
+  <tr>
+    <td align="left"><strong>🛡️ Hộ Sơn Trận Pháp</strong><br /><sub>Cloud, Security & DevOps</sub></td>
+    <td>
+      <img src="https://img.shields.io/badge/AWS-111827?style=flat-square&logo=amazonwebservices&logoColor=e6eef6" alt="AWS" />
+      <img src="https://img.shields.io/badge/Google_Cloud-111827?style=flat-square&logo=googlecloud&logoColor=93c5fd" alt="GCP" />
+      <img src="https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=93c5fd" alt="Docker" />
+      <img src="https://img.shields.io/badge/Nginx-111827?style=flat-square&logo=nginx&logoColor=93c5fd" alt="Nginx" />
+      <img src="https://img.shields.io/badge/Jenkins-111827?style=flat-square&logo=jenkins&logoColor=e6eef6" alt="Jenkins" />
+      <img src="https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=e6eef6" alt="Linux" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-111827?style=flat-square&logo=githubactions&logoColor=93c5fd" alt="CI/CD" />
+    </td>
+  </tr>
+  <tr>
+    <td align="left"><strong>✨ Linh Thú & Pháp Bảo</strong><br /><sub>AI & Payment Gateways</sub></td>
+    <td>
+      <img src="https://img.shields.io/badge/OpenAI-111827?style=flat-square&logo=openai&logoColor=e6eef6" alt="OpenAI" />
+      <img src="https://img.shields.io/badge/ZaloPay_%7C_VNPay_%7C_MoMo-111827?style=flat-square&logo=contactlesspayment&logoColor=93c5fd" alt="Vietnam Payments" />
+      <img src="https://img.shields.io/badge/Apple_Pay_%7C_Google_Pay-111827?style=flat-square&logo=applepay&logoColor=e6eef6" alt="Global Payments" />
+      <img src="https://img.shields.io/badge/Three.js-111827?style=flat-square&logo=threedotjs&logoColor=e6eef6" alt="Three.js" />
+    </td>
+  </tr>
+</table>
 
-## ✏️ Contributing
+---
 
-Check out the [Contributing Guide](https://github.com/saicaca/fuwari/blob/main/CONTRIBUTING.md) for details on how to contribute to this project.
+## 📜 Thiên Đạo Bảng · GitHub Analytics
 
-## 📄 License
+<div align="center">
 
-This project is licensed under the MIT License.
+<img height="168" src="https://github-readme-stats.vercel.app/api?username=nguyenbinhanltv&show_icons=true&bg_color=0d1117&title_color=e6eef6&icon_color=93c5fd&text_color=94a3b8&border_color=1e293b&border_radius=10" alt="Alan Nguyen GitHub Stats" />
+<img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nguyenbinhanltv&layout=compact&langs_count=8&bg_color=0d1117&title_color=e6eef6&text_color=94a3b8&border_color=1e293b&border_radius=10" alt="Top Languages" />
 
-[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fsaicaca%2Ffuwari.svg?type=large&issueType=license)](https://app.fossa.com/projects/git%2Bgithub.com%2Fsaicaca%2Ffuwari?ref=badge_large&issueType=license)
+<br />
+
+<img src="https://streak-stats.demolab.com?user=nguyenbinhanltv&background=0D1117&border=1E293B&ring=93C5FD&fire=C2414B&currStreakLabel=E6EEF6&sideLabels=94A3B8&currStreakNum=E6EEF6&sideNums=E6EEF6&dates=64748B&border_radius=10" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## 🏯 Tàng Kinh Các · Digital Garden & Scrolls
+
+Repo này đồng thời vận hành **Động Phủ Blog cá nhân** được xây dựng bằng **Astro v5 + Svelte v5 + Tailwind CSS** theo phong cách **Thủy Mặc Huyền Nguyệt**:
+
+- 🌐 **Live Site**: [https://nguyenbinhanltv.github.io/nguyenbinhanltv/](https://nguyenbinhanltv.github.io/nguyenbinhanltv/)
+- 📖 **Tiểu Sử & Đạo Lộ**: [About & Work Experience](https://nguyenbinhanltv.github.io/nguyenbinhanltv/about/)
+- 📚 **Kho Bí Kíp (Archive)**: [Technical Notes & Guides](https://nguyenbinhanltv.github.io/nguyenbinhanltv/archive/)
+
+<details>
+<summary>🛠️ <strong>Lệnh Tu Luyện Local (Blog Development Commands)</strong></summary>
+
+<br />
+
+| Command | Action |
+| :--- | :--- |
+| `pnpm install` | Cài đặt dependencies |
+| `pnpm dev` | Chạy local dev server tại `localhost:4321/nguyenbinhanltv/` |
+| `pnpm check` | Kiểm tra TypeScript & Astro diagnostics |
+| `pnpm build` | Build production vào `./dist/` và tạo chỉ mục tìm kiếm Pagefind |
+| `pnpm preview` | Xem trước bản build production |
+| `pnpm new-post <slug>` | Tạo bài viết mới trong `src/content/posts/` |
+
+</details>
+
+<div align="center">
+  <sub>🌙 <em>"Code with stillness of mirror water; scale with the force of ten thousand swords."</em> — Alan Nguyen</sub>
+</div>

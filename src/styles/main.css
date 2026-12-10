@@ -3,6 +3,27 @@
 @layer components {
     .card-base {
         @apply rounded-[var(--radius-large)] overflow-hidden bg-[var(--card-bg)] transition;
+        border: 1px solid var(--card-border);
+    }
+    .xianxia-card {
+        transition: border-color 240ms ease, box-shadow 240ms ease, background-color 200ms ease;
+    }
+    .xianxia-card:hover {
+        border-color: var(--card-border-hover);
+        box-shadow: 0 10px 30px -12px rgba(10, 18, 30, 0.35), 0 0 0 1px rgba(147, 197, 253, 0.08);
+    }
+    .xianxia-realm-badge {
+        @apply inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-mono font-medium tracking-wide;
+        background: var(--btn-regular-bg);
+        color: var(--btn-content);
+        border: 1px solid var(--card-border);
+    }
+    .xianxia-seal-dot {
+        width: 0.4rem;
+        height: 0.4rem;
+        border-radius: 9999px;
+        background-color: var(--seal-accent);
+        box-shadow: 0 0 6px rgba(194, 65, 75, 0.65);
     }
     h1, h2, h3, h4, h5, h6, p, a, span, li, ul, ol, blockquote, code, pre, table, th, td, strong {
         @apply transition;
@@ -148,5 +169,14 @@
     * {
         color: var(--codeblock-bg);
     }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

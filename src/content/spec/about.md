@@ -1,16 +1,16 @@
-# About
+# Đạo Lộ · About Alan Nguyen
 
-This is the demo site for [An Nguyen Binh](https://github.com/nguyenbinhanltv/nguyenbinhanltv).
+> *「 Nhất niệm thành trận, vạn dòng hóa linh — Architecting, securing & scaling distributed realms. 」*
+
+Welcome to the digital garden of **Alan Nguyen** ([`@nguyenbinhanltv`](https://github.com/nguyenbinhanltv)) — Senior Software Engineer & Tech Lead with 6+ years of experience architecting, securing, and scaling distributed & multi-platform systems.
 
 ::github{repo="nguyenbinhanltv/nguyenbinhanltv"}
 
-A full stack developer is highly adaptable, able to work on diverse projects, and is often sought after for their ability to build complete solutions from scratch.
+## Work Experience · Cảnh Giới Tu Luyện [^1]
 
-## Work Experience [^1]
-
-- **Software Development Team Lead** (_Sep, 2024 - Present_) <br/> Core team of build products
-  - Invented the first commercially practical incandescent light bulb.
-  - Developed the electric power distribution system.
+- **Software Development Team Lead** *(Hóa Thần · Sep, 2024 - Present)* <br/> Core engineering leadership
+  - Architecting, securing, and scaling distributed & multi-platform production systems.
+  - Leading core product engineering teams, technical design reviews, and delivery standards.
 
 - **Fullstack Developer** (_Feb, 2023 - Sep, 2024_) <br/> _1 year 7 months_ <br/> Working at AIRSTAGE CO.,LTD
   - Participate in developing, testing and launching the OCR web management system, built with Angular, and Nestjs to build core APIs. The main function of the system is to read invoices taken by image and store data, from which it can count, manage and export data into electronic invoices.

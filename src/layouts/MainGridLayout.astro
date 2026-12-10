@@ -61,10 +61,22 @@ const mainPanelTop = siteConfig.banner.enable
 
 <!-- Banner -->
 {siteConfig.banner.enable && <div id="banner-wrapper" class={`absolute z-10 w-full transition duration-700 overflow-hidden`} style={`top: -${BANNER_HEIGHT_EXTEND}vh`}>
-    <ImageWrapper id="banner" alt="Banner image of the blog" class:list={["object-cover h-full transition duration-700 opacity-0 scale-105"]}
+    <ImageWrapper id="banner" alt="Huyền Nguyệt Bạch Thụ — IT Tu Tiên Banner" class:list={["object-cover h-full transition duration-700 opacity-0 scale-105"]}
                   src={siteConfig.banner.src} position={siteConfig.banner.position}
     >
     </ImageWrapper>
+    <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/35 via-transparent to-[var(--page-bg)]"></div>
+    <div class="pointer-events-none hidden lg:flex flex-col justify-end absolute inset-x-0 bottom-[7rem] max-w-[var(--page-width)] mx-auto px-8">
+        <div class="max-w-md select-none">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-black/40 backdrop-blur-sm border border-white/15 text-xs font-mono tracking-widest uppercase text-slate-200/90 mb-2">
+                <span class="xianxia-seal-dot"></span>
+                <span>{siteConfig.subtitle}</span>
+            </div>
+            <p class="text-sm text-slate-200/85 drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)]">
+                「 Nhất niệm thành trận, vạn dòng hóa linh — Architecting &amp; scaling distributed realms. 」
+            </p>
+        </div>
+    </div>
 </div>}
 
 <!-- Main content -->
