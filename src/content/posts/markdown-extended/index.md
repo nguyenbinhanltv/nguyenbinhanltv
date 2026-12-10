@@ -1,6 +1,7 @@
 ---
 title: Markdown Extended Features
 published: 2024-10-25
+updated: 2024-11-29
 description: 'Read more about Markdown features in this Blog'
 image: './cover.png'
 tags: [Example, Markdown]
@@ -8,7 +9,7 @@ category: 'Examples'
 draft: false 
 ---
 
-## GitHub repository cards
+## GitHub Repository Cards
 
 You can add dynamic cards that link to GitHub repositories, on page load, the repository information is pulled from the GitHub API.
 
@@ -44,6 +45,8 @@ Critical content demanding immediate user attention due to potential risks.
 Negative potential consequences of an action.
 :::
 
+### Basic Syntax
+
 ```markdown
 :::note
 Highlights information that users should take into account, even when skimming.
@@ -53,6 +56,8 @@ Highlights information that users should take into account, even when skimming.
 Optional information to help a user be more successful.
 :::
 ```
+
+### Custom Titles
 
 The title of the admonition can be customized.
 
@@ -66,6 +71,8 @@ This is a note with a custom title.
 :::
 ```
 
+### GitHub Syntax
+
 > [!TIP]
 > [The GitHub syntax](https://github.com/orgs/community/discussions/16925) is also supported.
 
@@ -75,4 +82,13 @@ This is a note with a custom title.
 
 > [!TIP]
 > The GitHub syntax is also supported.
+```
+### Spoiler
+
+You can add spoilers to your text. The text also supports **Markdown** syntax.
+
+The content :spoiler[is hidden **ayyy**]!
+
+```markdown
+The content :spoiler[is hidden **ayyy**]!
 ```
