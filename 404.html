@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>This site has moved</title>
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      // Pages of the old site, and where the new one says the same. Everything else begins at its front.
+      const moved = { about: "about/", portfolio: "work/" };
+      const part = location.pathname.split("/")[2];
+      location.replace("https://alandev.io.vn/" + (Object.hasOwn(moved, part) ? moved[part] : ""));
+    </script>
+  </head>
+  <body>
+    <p>This site has moved to <a href="https://alandev.io.vn/">alandev.io.vn</a>.</p>
+  </body>
+</html>
