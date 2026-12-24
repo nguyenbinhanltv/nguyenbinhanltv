@@ -2,7 +2,7 @@
 
 **Solution architect and tech lead in Ho Chi Minh City.** I design platforms that keep working when a part of them fails.
 
-**[alandev.io.vn](https://alandev.io.vn)** · [One-page summary](https://alandev.io.vn/about/summary/) · [LinkedIn](https://www.linkedin.com/in/an-nguyen-techm/) · [X](https://x.com/AlanNguyen1ns)
+**[alandev.io.vn](https://alandev.io.vn)** · [Career](https://alandev.io.vn/about/career/) · [One-page summary](https://alandev.io.vn/about/summary/) · [LinkedIn](https://www.linkedin.com/in/an-nguyen-techm/) · [X](https://x.com/AlanNguyen1ns)
 
 [![A 3D hall with a running system. Its workers fail, claims still go through, and the workers come back.](hero.svg)](https://alandev.io.vn/#load=6&down=workers)
 
